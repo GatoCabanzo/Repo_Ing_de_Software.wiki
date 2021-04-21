@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU01 | 
-| Descripción | xxxxxx | 
+| Descripción | continuar desde 38:00| 
 | Datos de entrada | xxxxxx |
 | Datos de salida | xxxxxx |
 | Actor  | Usuario  |
