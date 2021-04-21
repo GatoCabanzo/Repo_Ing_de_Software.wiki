@@ -1,7 +1,5 @@
 ### Proyecto agendamiento de visitas
 
-| Hola | hola |
-| Hola | hola |
 
 | Primer encabezado | Segundo encabezado |
 | ------------- | ------------- |
