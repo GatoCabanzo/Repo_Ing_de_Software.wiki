@@ -2,8 +2,8 @@
 
 | Campo | Información |  
 | ------------- | ------------- |
-| Autor  | Alejandro Cabanzo   |
-| Código | CU01 |  21/04/2021
+| Autor  | Alejandro Cabanzo -  21/04/2021 |
+| Código | CU01 | 
 | Descripción | xxxxxx | 
 | Datos de entrada | xxxxxx |
 | Datos de salida | xxxxxx |
