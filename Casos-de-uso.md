@@ -2,5 +2,5 @@
 
 | Código | Descripción | Prioridad |
 | ------------- | ------------- | ------ |
-| IDK  | 1.8 o superior  |
-| Base de datos  | SQLite  |
+| CU-001  | 1.8 o superior  |
+| CU-002  | SQLite  |
