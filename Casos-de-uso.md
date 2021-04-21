@@ -2,13 +2,13 @@
 
 | Código | Nombre corto | Descripción | Prioridad |
 | ------------- | ------------- | ------ | ------- |
-| CU-001  | Agendar visita | Agendar una visita de acuerdo a los horarios disponibles del técnico, teniendo en cuenta fecha de inicio y fin, posterior al día actual | Alta | 
-| CU-002  | SQLite  |
-| CU-003  | SQLite  |
-| CU-004  | SQLite  |
-| CU-005  | SQLite  |
-| CU-006  | SQLite  |
-| CU-007  | SQLite  |
-| CU-008  | SQLite  |
-| CU-009  | SQLite  |
-| CU-010  | SQLite  |
+| CU01  | Agendar visita | Agendar una visita de acuerdo a los horarios disponibles del técnico, teniendo en cuenta fecha de inicio y fin, posterior al día actual | Alta | 
+| CU02  | SQLite  |
+| CU03  | SQLite  |
+| CU04  | SQLite  |
+| CU05  | SQLite  |
+| CU06  | SQLite  |
+| CU07  | SQLite  |
+| CU08  | SQLite  |
+| CU09  | SQLite  |
+| CU10  | SQLite  |
