@@ -18,8 +18,8 @@
 
 | Actor | Sistema |  
 | ------------- | ------------- |
-| 1. Registrar los datos de entrada  |   |
-| xx | 2. Verificar datos de entrada |  
+| 1. Registrar los datos de entrada  |  |
+| | 2. Verificar datos de entrada |  
 | | 3. Confirmar ingreso exitoso de datos | 
 
 ### Excepciones
