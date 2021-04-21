@@ -11,7 +11,7 @@
 | Requerimiento base  | RQ01 |
 | Precondiciones  | Que pasa antes de la ejecucion del caso de uso |
 | Postcondiciones  | Que pasa despues de la ejecución del caso de uso |
-| Mockup  | Usuario  |
+| Mockup  | ![imagen_2021-04-21_004831](https://user-images.githubusercontent.com/69229242/115502920-4b001980-a23b-11eb-99c8-6e89f110264a.png)  |
 
 
 ### Flujo
