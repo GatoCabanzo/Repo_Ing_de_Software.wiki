@@ -6,3 +6,6 @@
 | RQ04  | La aplicación debe contar con un cronómetro que se encontrará en la ventana llamada “visita en proceso”. Este cronómetro será iniciado por el técnico al momento de iniciar la visita y él mismo lo detendrá al acabar la visita. Este cronómetro determinará el tiempo que va a durar la visita y se va a expresar en un formato de horas y minutos. Este tiempo debe ser registrado y guardado en el historial de visitas del técnico.  | Baja |
 | RQ05  | El programa debe tener una ventana con dos botones, uno que permita acceder a la asignación de visitas para un técnico y otro donde se pueda ingresar al histórico de visitas realizados por técnico  | Media |
 | RQ06  | El programa debe tener una ventana que permita visualizar los horarios programados para cada técnico y mostrar por hora si está asignado para visita o si se encuentra disponible para asignar visita.  | Alta |
+
+
+* [Requerimientos](Requerimientos)
