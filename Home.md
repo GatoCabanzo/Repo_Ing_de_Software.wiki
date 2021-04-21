@@ -1,7 +1,7 @@
 ### Proyecto agendamiento de visitas
 
 
-| Primer encabezado | Segundo encabezado |
+| Requerimientos | Versión |
 | ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| IDK  | 1.8 o superior  |
+| Base de datos  | SQLite  |
