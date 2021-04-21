@@ -1,6 +1,6 @@
 ### listado general - casos de uso
 
-| Requerimientos | Versión |
-| ------------- | ------------- |
+| Código | Descripción | Prioridad |
+| ------------- | ------------- | ------ |
 | IDK  | 1.8 o superior  |
 | Base de datos  | SQLite  |
