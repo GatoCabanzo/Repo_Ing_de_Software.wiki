@@ -3,5 +3,5 @@
 
 | Requerimientos | Versión |
 | ------------- | ------------- |
-| IDK  | 1.8 o superior  |
+| JDK  | 1.8 o superior  |
 | Base de datos  | SQLite  |
