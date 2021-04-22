@@ -11,7 +11,7 @@
 | Requerimiento base  | RQ01 |
 | Precondiciones  | Debe oprimir el botón programar visita que lo dirige a la ventana de diligenciamiento de datos. |
 | Postcondiciones  | El programa debe regresar a la ventana principal. |
-| Mockup  | Se llega haciendo click en el botón programar visita. ![imagen_2021-04-21_004831](https://user-images.githubusercontent.com/69229242/115502920-4b001980-a23b-11eb-99c8-6e89f110264a.png) |
+| Mockup  | Se llega haciendo click en el botón programar visita. ![CU01](https://user-images.githubusercontent.com/69229242/115663074-849d5700-a305-11eb-980c-b76df727f7ee.PNG) |
 
 
 ### Flujo
