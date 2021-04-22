@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU02 | 
-| Descripción | Iniciar el programa que permitirá  | 
+| Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
