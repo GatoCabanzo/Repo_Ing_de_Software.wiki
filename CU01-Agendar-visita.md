@@ -10,13 +10,13 @@
 | Actor  | Usuario  |
 | Requerimiento base  | RQ01 |
 | Precondiciones  | Debe oprimir el botón programar visita que lo dirige a la ventana de diligenciamiento de datos |
-| Postcondiciones  | Debe enviar a la ventana principal |
+| Postcondiciones  | El programa debe regresar a la ventana principal |
 | Mockup  | Se llega haciendo click en el botón programar visita. ![imagen_2021-04-21_004831](https://user-images.githubusercontent.com/69229242/115502920-4b001980-a23b-11eb-99c8-6e89f110264a.png) |
 
 
 ### Flujo
 
-| Actor | Sistema |  
+| Actor | Sistema |  47.39
 | ------------- | ------------- |
 | 1. Registrar los datos de la visita |  |
 | 2. Hacer click botón confirmar visita |  | 
