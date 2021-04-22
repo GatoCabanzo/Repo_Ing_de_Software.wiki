@@ -1,0 +1,39 @@
+### Iniciar aplicación
+
+| Campo | Información |  
+| ------------- | ------------- |
+| Autor  | Alejandro Cabanzo -  21/04/2021 |
+| Código | CU01 | 
+| Descripción | Iniciar el programa que permitirá  | 
+| Datos de entrada | Nombre técnico, fecha visita, hora inicio de visita, hora fin de visita, motivo de la visita. |
+| Datos de salida | N/A |
+| Actor  | Usuario  |
+| Requerimiento base  | RQ01 |
+| Precondiciones  | Debe oprimir el botón programar visita que lo dirige a la ventana de diligenciamiento de datos. |
+| Postcondiciones  | El programa debe regresar a la ventana principal. |
+| Mockup  | Se llega haciendo click en el botón programar visita. ![CU01](https://user-images.githubusercontent.com/69229242/115663074-849d5700-a305-11eb-980c-b76df727f7ee.PNG) |
+
+
+### Flujo
+
+| Actor | Sistema | 
+| ------------- | ------------- |
+| 1. Registrar los datos de la visita |  |
+| 2. Hacer click botón confirmar visita |  | 
+| | 3. Verificar que no existan campos vacíos |  
+| | 4. Verificar fecha posterior al día de hoy |  
+| | 5. Verificar hora disponible para asignar visita |  
+| | 6. Almacenar información |  
+| | 7. Confirmar ingreso exitoso de datos a través de mensaje en pantalla | 
+
+### Excepciones
+
+| Paso | Solución |  
+| ------------- | ------------- |
+| 3. Datos vacíos | 3.1 No ejecutar método de almacenamiento  |
+|  | 3.2 Enviar mensaje en pantalla "Datos vacíos, diligencie los campos"  |
+|  | 3.3 Devolver a pantalla de programación de visitas con los campos restablecidos (vacíos)  |
+| 4. la fecha ingresada es anterior o actual al día | 4.1 Enviar mensaje en pantalla "ingresar fechas posteriores al día actual"  | 
+|  | 4.2 Devolver a pantalla de programación de visitas con los campos restablecidos (vacíos)  | 
+| 5. Hora ingresada no esta disponible | 5.1 Enviar mensaje en pantalla "El técnico ya tiene visita programada en el horario seleccionado" | 
+|  | 5.2 Devolver a pantalla de programación de visitas con los campos restablecidos (vacíos)  |
