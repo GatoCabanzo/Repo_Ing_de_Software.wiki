@@ -16,7 +16,7 @@
 
 ### Flujo
 
-| Actor | Sistema |  47.39
+| Actor | Sistema | 
 | ------------- | ------------- |
 | 1. Registrar los datos de la visita |  |
 | 2. Hacer click botón confirmar visita |  | 
@@ -24,12 +24,12 @@
 | | 4. Verificar fecha posterior al día de hoy |  
 | | 5. Verificar hora disponible para asignar visita |  
 | | 6. Almacenar información |  
-| | 7. Confirmar ingreso exitoso de datos a través de mensaje | 
+| | 7. Confirmar ingreso exitoso de datos a través de mensaje en pantalla | 
 
 ### Excepciones
 
 | Paso | Solución |  
 | ------------- | ------------- |
-| Autor  | Usuario  |
-| Código | CU01 |  
-| Descripción | xxxxxx | 
+| 3. Datos vacíos | 3.1 Enviar mensaje en pantalla "Datos vacíos, diligencie los campos"  |
+| 4. la fecha ingresada es anterior o actual al día | 4.1 Enviar mensaje en pantalla "ingresar fechas posteriores al día actual"  |  
+| 5. Hora ingresada no esta disponible | 5.1 Enviar mensaje en pantalla "El técnico ya tiene visita programada en el horario seleccionado" | 
