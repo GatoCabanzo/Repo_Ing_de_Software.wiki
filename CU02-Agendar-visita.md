@@ -3,12 +3,12 @@
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU01 | 
+| Código | CU02 | 
 | Descripción | Almacenar la información que contiene la programación de la visita técnica, la fecha debe ser posterior a hoy y la hora de la visita debe estar disponible en el horario de agendamientos. | 
 | Datos de entrada | Nombre técnico, fecha visita, hora inicio de visita, hora fin de visita, motivo de la visita. |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ01 |
+| Requerimiento base  | RQ02 |
 | Precondiciones  | Debe oprimir el botón programar visita que lo dirige a la ventana de diligenciamiento de datos. |
 | Postcondiciones  | El programa debe regresar a la ventana principal. |
 | Mockup  | Se llega haciendo click en el botón programar visita. ![CU01](https://user-images.githubusercontent.com/69229242/115663074-849d5700-a305-11eb-980c-b76df727f7ee.PNG) |
