@@ -3,7 +3,7 @@
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU02 | 
+| Código | CU01 | 
 | Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
