@@ -1,1 +1,29 @@
-dcdcxc
+### Iniciar aplicación
+
+| Campo | Información |  
+| ------------- | ------------- |
+| Autor  | Alejandro Cabanzo -  21/04/2021 |
+| Código | CU01 | 
+| Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
+| Datos de entrada | N/A |
+| Datos de salida | N/A |
+| Actor  | Usuario  |
+| Requerimiento base  | RQ01 |
+| Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
+| Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
+| Mockup  | Se llega iniciando la aplicación/programa.  |
+
+
+### Flujo
+
+| Actor | Sistema | 
+| ------------- | ------------- |
+| 1. Hacer click botón Agregar visita |  | 
+| 2. Hacer click botón Agregar horario |  | 
+
+### Excepciones
+
+| Paso | Solución |  
+| ------------- | ------------- |
+| 1. Invocación del método vinculado al botón programar visita | 3.1 No realizar acción  |
+| 2. Invocación del método vinculado al botón Agregar horario | 3.1 No realizar acción  |
