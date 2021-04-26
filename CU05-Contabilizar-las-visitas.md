@@ -1,14 +1,14 @@
-### Iniciar aplicación
+### Contabilizar las visitas
 
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU01 | 
-| Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
+| Código | CU05 | 
+| Descripción | Establecer el cronómetro que llevara el tiempo registrado en el servicio de cada visita | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ01 |
+| Requerimiento base  | RQ05 |
 | Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
 | Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
 | Mockup  | Se llega iniciando la aplicación/programa.  |
