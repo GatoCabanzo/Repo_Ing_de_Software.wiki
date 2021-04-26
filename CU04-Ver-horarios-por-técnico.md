@@ -1,14 +1,14 @@
-### Iniciar aplicación
+### Ver horarios por técnico
 
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU01 | 
-| Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
+| Código | CU04 | 
+| Descripción | Visualizar los horarios registrados por técnico para cada visita | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ01 |
+| Requerimiento base  | RQ04 |
 | Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
 | Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
 | Mockup  | Se llega iniciando la aplicación/programa.  |
