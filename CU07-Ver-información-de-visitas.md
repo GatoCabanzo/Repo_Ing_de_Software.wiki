@@ -1,10 +1,10 @@
-### Iniciar aplicación
+### Ver información de visitas
 
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU07 | 
-| Descripción | Iniciar el programa que permitirá registrar los agendamientos de visita | 
+| Descripción | Visualizar la información registrada por cada visita | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
