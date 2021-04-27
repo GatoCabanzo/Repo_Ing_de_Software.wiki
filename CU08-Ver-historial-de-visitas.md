@@ -1,4 +1,4 @@
-### Ver información de visitas
+### Ver historial de visitas
 
 | Campo | Información |  
 | ------------- | ------------- |
