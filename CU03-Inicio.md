@@ -11,7 +11,7 @@
 | Requerimiento base  | RQ02 |
 | Precondiciones  | Debe oprimir el botón Asignar visita que lo dirige al inicio de las opciones |
 | Postcondiciones  | El programa debe continuar a la ventana de la opción que escoja el usuario |
-| Mockup  | Se llega haciendo click en el botón Asignar visita. ![Untitled Diagram (1)](https://user-images.githubusercontent.com/69229242/116191919-ba21b600-a6f2-11eb-85d5-0fb4f39761e1.png) |
+| Mockup  | Se llega haciendo click en el botón Asignar visita.![Untitled Diagram (1)](https://user-images.githubusercontent.com/69229242/116191919-ba21b600-a6f2-11eb-85d5-0fb4f39761e1.png) |
 
 
 ### Flujo
