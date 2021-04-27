@@ -11,7 +11,7 @@
 | Requerimiento base  | RQ06 |
 | Precondiciones  | Debe empezar la ejecución de la ventana oprimiendo el botón Historial |
 | Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
-| Mockup  | Se llega a través del botón Historial. ![Untitled Diagram (10)](https://user-images.githubusercontent.com/69229242/116199649-f9550480-a6fc-11eb-9675-9a91caa17ecc.png)  |
+| Mockup  | Se llega a través del botón Historial. ![Untitled Diagram (11)](https://user-images.githubusercontent.com/69229242/116199934-4e911600-a6fd-11eb-80c6-59aeeef5b39f.png) |
 
 
 ### Flujo
