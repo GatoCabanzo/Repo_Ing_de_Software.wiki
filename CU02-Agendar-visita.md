@@ -9,9 +9,9 @@
 | Datos de salida | N/A |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ02 |
-| Precondiciones  | Debe oprimir el botón programar visita que lo dirige a la ventana de diligenciamiento de datos. |
-| Postcondiciones  | El programa debe regresar a la ventana principal. |
-| Mockup  | Se llega haciendo click en el botón programar visita. ![CU01](https://user-images.githubusercontent.com/69229242/115663074-849d5700-a305-11eb-980c-b76df727f7ee.PNG) |
+| Precondiciones  | Debe oprimir el botón Agregar visita que lo dirige a la ventana de diligenciamiento de datos. |
+| Postcondiciones  | El programa debe regresar a la ventana que lo invoca |
+| Mockup  | Se llega haciendo click en el botón Agregar visita. ![CU01](https://user-images.githubusercontent.com/69229242/115663074-849d5700-a305-11eb-980c-b76df727f7ee.PNG) |
 
 
 ### Flujo
