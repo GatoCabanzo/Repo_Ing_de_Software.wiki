@@ -6,12 +6,12 @@
 | Código | CU06 | 
 | Descripción | Evaluar el servicio de la visita a través de una calificación | 
 | Datos de entrada | N/A |
-| Datos de salida | N/A |
+| Datos de salida | Excelente, Bueno, Aceptable, Malo |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ06 |
-| Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
-| Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
-| Mockup  | Se llega iniciando la aplicación/programa.  |
+| Requerimiento base  | RQ05 |
+| Precondiciones  | Debe acceder a través del botón Calificar |
+| Postcondiciones  | El programa debe volver a la venta de visita en proceso |
+| Mockup  | Se llega a través del botón calificar ![Untitled Diagram (9)](https://user-images.githubusercontent.com/69229242/116198594-c2caba00-a6fb-11eb-9e8e-020b377fe288.png)  |
 
 
 ### Flujo
