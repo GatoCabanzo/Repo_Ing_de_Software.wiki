@@ -1,4 +1,4 @@
-### Agendar visita
+### Agregar visita
 
 | Campo | Información |  
 | ------------- | ------------- |
