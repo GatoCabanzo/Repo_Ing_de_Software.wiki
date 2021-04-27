@@ -3,15 +3,15 @@
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU04 | 
-| Descripción | Visualizar los horarios registrados por técnico para cada visita | 
-| Datos de entrada | N/A |
+| Código | CU05 | 
+| Descripción | Visualizar los horarios registrados por técnico para cada visita pendiente | 
+| Datos de entrada | Técnico |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
-| Requerimiento base  | RQ04 |
-| Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
-| Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
-| Mockup  | Se llega iniciando la aplicación/programa.  |
+| Requerimiento base  | RQ03 |
+| Precondiciones  | Debe ingresar a la ventana después de oprimir el botón listado de visitas |
+| Postcondiciones  | La ventana debe mostrar la información de visitas programadas para el técnico |
+| Mockup  | Se llega oprmiendo el botó de lista de visitas ![Untitled Diagram (6)](https://user-images.githubusercontent.com/69229242/116195401-c65c4200-a6f7-11eb-80a3-6a24633f0418.png)  |
 
 
 ### Flujo
