@@ -24,15 +24,18 @@
 | 4. Ingresar Calificación |  | 
 | 5. Hacer click botón Finalizar tiempo |  | 
 |  | 6. Detiene el temporizador | 
-|  | 7. Almacena el dato del tiempo | 
-| 8. Hacer click botón Finalizar visita |  | 
-|  | 9. Verifica que el campo de diagnóstico este diligenciado | 
+| 7. Hacer click botón Finalizar visita |  | 
+|  | 8. Verifica que el campo de diagnóstico este diligenciado | 
+|  | 9. Almacena el dato del tiempo | 
 |  | 10. Almacena la información de la visita en un archivo | 
 ### Excepciones
 
 | Paso | Solución |  
 | ------------- | ------------- |
-| 1. Invocación del método vinculado al botón Empezar tiempo | 3.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Finalizar tiempo | 3.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Calificación | 3.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Finalizar visita | 3.1 No realizar acción  |
+| 1. Invocación del método vinculado al botón Empezar tiempo | 1.1 No realizar acción  |
+| 2. No empieza el temporizador | 2.1 No realizar acción  |
+| 3. Campo diagnostico vacío | 3.1 No realizar acción  |
+| 4. Invocación del método vinculado al botón Calificación | 4.1 No realizar acción  |
+| 5. Invocación del método vinculado al botón Finalizar tiempo | 5.1 No realizar acción  |
+| 6. temporizador no se detiene | 6.1 No realizar acción  |
+| 7. Invocación del método vinculado al botón Finalizar visita | 7.1 No realizar acción  |
