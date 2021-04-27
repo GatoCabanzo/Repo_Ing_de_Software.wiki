@@ -4,14 +4,15 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU02 | 
-| Descripción | Permitir la selección entre dos opciones del programa, agregar visita y agregar horario técnico | 
+| Descripción | Permitir la selección entre tres opciones del programa, agregar visita, agregar horario técnico y volver | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ02 |
-| Precondiciones  | Debe oprimir el botón Asignar visita que lo dirige al inicio de las opciones |
+| Precondiciones  | Debe oprimir el botón agregar visita que lo dirige a la ventana de las opciones |
 | Postcondiciones  | El programa debe continuar a la ventana de la opción que escoja el usuario |
-| Mockup  | Se llega haciendo click en el botón Asignar visita.  ![Untitled Diagram (1)](https://user-images.githubusercontent.com/69229242/116191919-ba21b600-a6f2-11eb-85d5-0fb4f39761e1.png) |
+| Mockup  | Se llega haciendo click en el botón Asignar visita.  ![Untitled Diagram (5)](https://user-images.githubusercontent.com/69229242/116193798-872cf180-a6f5-11eb-820c-9d7b5e3d37be.png)
+ |
 
 
 ### Flujo
