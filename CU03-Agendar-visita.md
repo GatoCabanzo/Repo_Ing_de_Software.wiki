@@ -3,7 +3,7 @@
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
-| Código | CU02 | 
+| Código | CU03 | 
 | Descripción | Almacenar la información que contiene la programación de la visita técnica, la fecha debe ser posterior a hoy y la hora de la visita debe estar disponible en el horario de agendamientos. | 
 | Datos de entrada | Nombre técnico, fecha visita, hora inicio de visita, hora fin de visita, motivo de la visita. |
 | Datos de salida | N/A |
