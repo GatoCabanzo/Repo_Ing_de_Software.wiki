@@ -11,7 +11,8 @@
 | Requerimiento base  | RQ01 |
 | Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
 | Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario |
-| Mockup  | Se llega iniciando la aplicación/programa. ![Untitled Diagram (1)](https://user-images.githubusercontent.com/69229242/116188552-3a451d00-a6ed-11eb-9f5f-1e22bc8e5f1f.png) |
+| Mockup  | Se llega iniciando la aplicación/programa. ![Untitled Diagram (3)](https://user-images.githubusercontent.com/69229242/116193479-0ff75d80-a6f5-11eb-8c77-dc2375cc776c.png)
+ |
 
 
 ### Flujo
