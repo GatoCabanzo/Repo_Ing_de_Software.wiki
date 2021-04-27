@@ -18,12 +18,15 @@
 
 | Actor | Sistema | 
 | ------------- | ------------- |
-| 1. Hacer click botón Agregar visita |  | 
-| 2. Hacer click botón Agregar horario |  | 
+| 1. Seleccionar técnico |  | 
+| 2. Seleccionar fecha |  | 
+| 3. Hacer click en botón ver historial |  | 
+| 4. Hacer click en botón Volver |  | 
 
 ### Excepciones
 
 | Paso | Solución |  
 | ------------- | ------------- |
-| 1. Invocación del método vinculado al botón programar visita | 3.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Agregar horario | 3.1 No realizar acción  |
+| 1. Invocación de la lista que contiene a los técnicos | 1.1 No realizar acción  |
+| 3. Invocación del método vinculado al botón Ver historial | 3.1 No realizar acción  |
+| 4. Invocación del método vinculado al botón Volver | 4.1 No realizar acción  |
