@@ -19,12 +19,12 @@
 
 | Actor | Sistema | 
 | ------------- | ------------- |
-| 1. Hacer click botón Asignar visitas |  | 
-| 2. Hacer click botón Listado de visitas |  | 
+| 1. Hacer click botón Programación de visitas |  | 
+| 2. Hacer click botón Historial de visitas |  | 
 
 ### Excepciones
 
 | Paso | Solución |  
 | ------------- | ------------- |
-| 1. Invocación del método vinculado al botón Asignar visita | 1.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Listado de visitas | 2.1 No realizar acción  |
+| 1. Invocación del método vinculado al botón Programación de visita | 1.1 No realizar acción  |
+| 2. Invocación del método vinculado al botón Historial de visitas | 2.1 No realizar acción  |
