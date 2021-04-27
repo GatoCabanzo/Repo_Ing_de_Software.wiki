@@ -8,5 +8,5 @@
 | [CU04](CU04-Agregar-horario-técnico)  | Agregar horario técnico | Ingresar información de horario laboral del técnico, tal como las fechas disponibles y el rango de tiempo | Alta |
 | [CU05](CU05-Ver-horarios-por-técnico)  | Ver horarios por técnico  | Visualizar la información correspondiente a las visitas programadas para cada técnico, indicando disponibilidad o visita agendada | Alta |
 | [CU06](CU06-Iniciar-la-visita---contabilizar-tiempo)  | Iniciar la visita - contabilizar tiempo | Verificar el tiempo registrado en cada visita de acuerdo a la programación | Alta |
-| [CU06](CU06-Calificar-la-visita)  | Calificar la visita  | Evaluar el servicio prestado por el técnico de acuerdo al motivo de la visita y la solución dada | Media | 
+| [CU07](CU07-Calificar-la-visita)  | Calificar la visita  | Evaluar el servicio prestado por el técnico de acuerdo al motivo de la visita y la solución dada | Media | 
 | [CU07](CU07-Ver-información-de-visitas)  | Ver información de visitas | Visualizar la información registrada por cada visita realizada, incluyendo calificación y tiempo del servicio por visita | Alta | 
