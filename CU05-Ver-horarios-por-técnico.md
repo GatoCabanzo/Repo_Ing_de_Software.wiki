@@ -11,7 +11,7 @@
 | Requerimiento base  | RQ03 |
 | Precondiciones  | Debe ingresar a la ventana después de oprimir el botón listado de visitas |
 | Postcondiciones  | La ventana debe mostrar la información de visitas pendientes para el técnico |
-| Mockup  | Se llega oprimiendo el botón de lista de visitas ![Untitled Diagram (6)](https://user-images.githubusercontent.com/69229242/116195401-c65c4200-a6f7-11eb-80a3-6a24633f0418.png)  |
+| Mockup  | Se llega oprimiendo el botón de lista de visitas ![Untitled Diagram (7)](https://user-images.githubusercontent.com/69229242/116196014-92cde780-a6f8-11eb-91dc-80a3cab874c7.png)  |
 
 
 ### Flujo
