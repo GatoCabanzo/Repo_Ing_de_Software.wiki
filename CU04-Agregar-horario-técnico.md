@@ -4,7 +4,7 @@
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU04 | 
 | Descripción | Ingresar los datos correspondientes al horario disponible del técnico | 
-| Datos de entrada | N/A |
+| Datos de entrada | Técnico, días, horas |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ02 |
