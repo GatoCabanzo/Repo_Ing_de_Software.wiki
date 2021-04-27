@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU02 | 
-| Descripción | Permitir la selección entre dos posibles opciones para configurar, agregar visita y agregar horario tecnico | 
+| Descripción | Permitir la selección entre dos opciones del programa, agregar visita y agregar horario técnico | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
