@@ -26,5 +26,7 @@
 
 | Paso | Solución |  
 | ------------- | ------------- |
-| 1. Invocación del método vinculado al botón Programación de visita | 1.1 No realizar acción  |
-| 2. Invocación del método vinculado al botón Historial de visitas | 2.1 No realizar acción  |
+| 1. Invocación del método vinculado al botón Programación de visita | 1.1 No ejecutar método invocador de ventana  |
+|  | 1.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
+| 2. Invocación del método vinculado al botón Historial de visitas | 2.1 No ejecutar método invocador de ventana  |
+|  | 1.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
