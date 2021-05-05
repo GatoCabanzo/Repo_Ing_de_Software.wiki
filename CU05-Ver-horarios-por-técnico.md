@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU05 | 
-| Descripción | Visualizar los horarios registrados por técnico para cada visita pendiente | 
+| Descripción | Visualizar la información correspondiente a las visitas programadas para cada técnico, indicando disponibilidad o visita agendada | 
 | Datos de entrada | Técnico |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
