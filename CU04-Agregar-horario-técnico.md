@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU04 | 
-| Descripción | Ingresar los datos correspondientes al horario disponible del técnico | 
+| Descripción | Ingresar información de horario laboral del técnico, tal como las fechas disponibles y el rango de tiempo | 
 | Datos de entrada | Técnico, días, horas |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
