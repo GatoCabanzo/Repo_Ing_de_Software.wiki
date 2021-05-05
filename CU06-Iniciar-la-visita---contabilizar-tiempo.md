@@ -5,7 +5,7 @@
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU06 | 
 | Descripción | Establecer el cronómetro que llevara el tiempo registrado al iniciar y finalizar cada visita | 
-| Datos de entrada | iniciar visita, finalizar visita, diagnostico |
+| Datos de entrada | empezar tiempo, finalizar tiempo, diagnostico |
 | Datos de salida | tiempo registrado, calificación |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ04 |
