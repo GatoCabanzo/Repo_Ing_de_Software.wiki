@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU07 | 
-| Descripción | Evaluar el servicio de la visita a través de una calificación | 
+| Descripción | Evaluar el servicio prestado por el técnico de acuerdo al motivo de la visita y la solución dada | 
 | Datos de entrada | N/A |
 | Datos de salida | Excelente, Bueno, Aceptable, Malo |
 | Actor  | Usuario  |
