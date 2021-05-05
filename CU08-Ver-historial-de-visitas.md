@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU08 | 
-| Descripción | Visualizar la información registrada por cada visita realizada (historial) | 
+| Descripción | Visualizar la información registrada por cada visita realizada, incluyendo calificación y tiempo del servicio empleado por visita | 
 | Datos de entrada | Técnico, fecha |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
