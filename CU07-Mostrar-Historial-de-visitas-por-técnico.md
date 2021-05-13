@@ -4,14 +4,14 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU07 | 
-| Descripción | Mostrar la historial de visitas realizadas por técnico, a través de una tabla presentada en la ventana del programa | 
+| Descripción | Mostrar la historial de visitas realizadas por técnico, a través de una tabla presentada en la ventana del programa. | 
 | Datos de entrada | Nombre técnico |
-| Datos de salida | Registros ingresados en la tabla visitas |
+| Datos de salida | Registros ingresados en la tabla visitas, archivo en formato .txt que almacena la información completa por visita realizada. |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ07 |
 | Precondiciones  | Debe oprimir el botón Historial de visitas, que lo dirige a la ventana correspondiente al historial. |
 | Postcondiciones  | El programa debe mostrar en pantalla la información correspondiente a las visitas realizadas, a través de la visualización de la tabla visitas. |
-| Mockup  | Se llega a través del botón Historial de visitas ![Untitled Diagram (19)](https://user-images.githubusercontent.com/69229242/118082100-30c0e380-b382-11eb-8053-a8fb921bf128.png) |
+| Mockup  | Se llega a través del botón Historial de visitas. ![Untitled Diagram (19)](https://user-images.githubusercontent.com/69229242/118082100-30c0e380-b382-11eb-8053-a8fb921bf128.png) |
 
 
 | Actor | Sistema | 
