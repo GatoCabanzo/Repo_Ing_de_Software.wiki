@@ -2,7 +2,7 @@
 
 | Código | Nombre corto | Descripción | Prioridad |
 | ------------- | ------------- | ------ | ------- |
-| [CU01](CU01-Iniciar-aplicación)  | Iniciar Aplicación  | Empezar la ejecución del programa | Alta |
+| [CU01](CU01-Iniciar-aplicación)  | Iniciar Aplicación  | Iniciar el programa, Mostrar la ventana principal de acceso a la aplicación. | Alta |
 | [CU02](CU02-Programación-de-visitas)  | Programación de visitas  | Mostrar tres opciones para continuar con la ejecución del programa | Alta |
 | [CU03](CU03-Agregar-visita)  | Agregar visita | Agendar una visita de acuerdo a los horarios disponibles del técnico, teniendo en cuenta fecha de inicio y fin, posterior al día actual | Alta | 
 | [CU04](CU04-Agregar-horario-técnico)  | Agregar horario técnico | Ingresar información de horario laboral del técnico, tal como las fechas disponibles y el rango de tiempo | Alta |
