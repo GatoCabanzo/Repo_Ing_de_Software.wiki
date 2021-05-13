@@ -3,9 +3,9 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU04 | 
-| Descripción | Almacenar la nueva información registrada para una visita programada anteriormente, la nueva fecha para la visita debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | 
-| Datos de entrada | Id visita, Nombre técnico, fecha visita, hora visita, dirección, motivo visita |
-| Datos de salida | Registro generado en tabla visitas_programadas  |
+| Descripción | Almacenar la nueva información registrada para una visita programada anteriormente, la nueva fecha para la visita debe ser posterior a hoy y la hora de la visita no debe estar registrada en la tabla donde persiste la información. | 
+| Datos de entrada | Id visita, Nombre técnico, fecha visita, hora visita, dirección, motivo visita. |
+| Datos de salida | Registro generado en tabla visitas. |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ04 |
 | Precondiciones  | Debe oprimir el botón Modificar visita que lo dirige a la ventana de actualización y cambio de datos. |
