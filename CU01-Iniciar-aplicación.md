@@ -9,8 +9,8 @@
 | Datos de salida | N/A |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ01 |
-| Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa |
-| Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario, de acuerdo a las dos opciones presentadas: Menú principal e Historial de visitas |
+| Precondiciones  | Debe empezar la ejecución de la aplicación oprimiendo el botón que permite iniciar el programa. |
+| Postcondiciones  | El programa debe ingresar a la ventana escogida por el usuario, de acuerdo a las dos opciones presentadas: Menú principal e Historial de visitas. |
 | Mockup  | Se llega iniciando la aplicación/programa. ![Untitled Diagram (12)](https://user-images.githubusercontent.com/69229242/118074600-e0428980-b373-11eb-8705-2f9198e49c44.png)
 
  |
