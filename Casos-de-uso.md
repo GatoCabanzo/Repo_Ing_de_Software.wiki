@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------ | ------- |
 | [CU01](CU01-Iniciar-aplicación)  | Iniciar Aplicación  | Iniciar el programa, Mostrar la ventana principal de acceso a la aplicación. | Alta |
 | [CU02](CU02-Ver-el-menú-principal)  | Ver el menú principal  | Mostrar la ventana que contiene las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas | Alta |
-| [CU03](CU03-Agregar-visita)  | Agregar visita | Agendar una visita de acuerdo a los horarios disponibles del técnico, teniendo en cuenta fecha de inicio y fin, posterior al día actual | Alta | 
+| [CU03](CU03-Almacenar-nueva-visita)  | Almacenar nueva visita | Agendar una visita de acuerdo a los horarios disponibles del técnico, teniendo en cuenta fecha de inicio y fin, posterior al día actual | Alta | 
 | [CU04](CU04-Agregar-horario-técnico)  | Agregar horario técnico | Ingresar información de horario laboral del técnico, tal como las fechas disponibles y el rango de tiempo | Alta |
 | [CU05](CU05-Ver-horarios-por-técnico)  | Ver horarios por técnico  | Visualizar la información correspondiente a las visitas programadas para cada técnico, indicando disponibilidad o visita agendada | Alta |
 | [CU06](CU06-Iniciar-la-visita---contabilizar-tiempo)  | Iniciar la visita - contabilizar tiempo | Establecer el cronómetro que llevara el tiempo registrado al iniciar y finalizar cada visita | Media |
