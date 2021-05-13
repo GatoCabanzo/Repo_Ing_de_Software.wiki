@@ -1,7 +1,7 @@
 ### Proyecto agendamiento de visitas
 
 
-| Requerimientos | Versión |
+| Requerimientos para ejecución del programa | Versión |
 | ------------- | ------------- |
 | JDK  | 1.8 o superior  |
 | Base de datos  | DB Browser (SQLite)  |
