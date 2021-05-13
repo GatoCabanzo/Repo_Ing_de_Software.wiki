@@ -10,7 +10,7 @@
 | Requerimiento base  | RQ04 |
 | Precondiciones  | Debe oprimir el botón Modificar visita que lo dirige a la ventana de actualización y cambio de datos. |
 | Postcondiciones  | El programa debe almacenar la nueva información registrada en los campos de la ventana, posterior a esta acción los campos deben quedar vacíos. |
-| Mockup  | Se llega oprimiendo el botón de Modificar visita ![Untitled Diagram (15)](https://user-images.githubusercontent.com/69229242/118078090-06b7f300-b37b-11eb-9fb3-7da8730570cc.png)
+| Mockup  | Se llega oprimiendo el botón de Modificar visita. ![Untitled Diagram (15)](https://user-images.githubusercontent.com/69229242/118078090-06b7f300-b37b-11eb-9fb3-7da8730570cc.png)
  |
 
 
