@@ -6,12 +6,12 @@
 | Código | CU03 | 
 | Descripción | Almacenar la información que contiene la programación de la visita técnica generada, la fecha de la visita creada debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | 
 | Datos de entrada | Nombre técnico, fecha visita, hora visita, dirección, motivo de la visita. |
-| Datos de salida | Registro generado en tabla visitas_programadas |
+| Datos de salida | Registro generado en tabla visitas. |
 | Actor  | Usuario |
 | Requerimiento base  | RQ02 |
 | Precondiciones  | Debe oprimir el botón Crear visita que lo dirige a la ventana de diligenciamiento de datos. |
 | Postcondiciones  | El programa debe almacenar la información registrada en los campos de la ventana, posterior a esto los campos deben quedar vacíos.  |
-| Mockup  | Se llega haciendo click en el botón Agregar visita. ![Untitled Diagram (14)](https://user-images.githubusercontent.com/69229242/118077028-f0a93300-b378-11eb-8f7b-bdcedb99386c.png)
+| Mockup  | Se llega haciendo click en el botón Crear nueva visita. ![Untitled Diagram (14)](https://user-images.githubusercontent.com/69229242/118077028-f0a93300-b378-11eb-8f7b-bdcedb99386c.png)
  |
 
 
