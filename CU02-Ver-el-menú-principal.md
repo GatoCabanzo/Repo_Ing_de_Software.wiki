@@ -1,10 +1,10 @@
-### Menú principal
+### Ver el menú principal
 
 | Campo | Información |  
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU02 | 
-| Descripción | Permitir la selección entre tres opciones del programa, agregar visita, agregar horario técnico y volver | 
+| Descripción | Mostrar las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
