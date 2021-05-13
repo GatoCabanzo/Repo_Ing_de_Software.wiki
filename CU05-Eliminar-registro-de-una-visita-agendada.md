@@ -1,4 +1,4 @@
-### Eliminar registros de visitas agendadas 
+### Eliminar registro de una visita agendada
 
 | Campo | Información |  
 | ------------- | ------------- |
