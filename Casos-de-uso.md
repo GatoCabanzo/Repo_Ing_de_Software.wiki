@@ -8,5 +8,5 @@
 | [CU04](CU04-Almacenar-información-modificada-de-la-visita)  | Almacenar información modificada de la visita | Almacenar la nueva información registrada para una visita programada anteriormente, la nueva fecha para la visita debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | Alta |
 | [CU05](CU05-Eliminar-registro-de-una-visita-agendada)  | Eliminar registro de una visita agendada | Suprimir la información almacenada en tabla, correspondiente a la visita seleccionada de acuerdo al id registrado en la ventana | Alta |
 | [CU06](CU06-Iniciar-la-visita-y-contabilizar-tiempo)  | Iniciar la visita y contabilizar tiempo | Iniciar el temporizador que llevará el tiempo invertido en cada visita | Media |
-| [CU07](CU07-Calificar-la-visita)  | Calificar la visita  | Evaluar el servicio prestado por el técnico de acuerdo al motivo de la visita y la solución dada | Media | 
+| [CU07](CU07-Ver-historial-de-visitas)  | Calificar la visita  | Evaluar el servicio prestado por el técnico de acuerdo al motivo de la visita y la solución dada | Media | 
 | [CU08](CU08-Ver-historial-de-visitas)  | Ver historial de visitas | Visualizar la información registrada por cada visita realizada, incluyendo calificación y tiempo del servicio empleado por visita | Media | 
