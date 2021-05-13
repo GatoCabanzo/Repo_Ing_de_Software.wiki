@@ -1,4 +1,4 @@
-### Agendar visita
+### Menú principal
 
 | Campo | Información |  
 | ------------- | ------------- |
