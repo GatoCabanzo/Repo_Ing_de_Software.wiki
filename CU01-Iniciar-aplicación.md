@@ -32,7 +32,7 @@
 | ------------- | ------------- |
 | 1. El programa no inicia | 1.1 No ejecutar programa  |
 |  | 1.1 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
-| 1.1 Invocación del método vinculado al botón Programación de visita | 1.1 No ejecutar método invocador de ventana  |
-|  | 1.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
-| 1.2 Invocación del método vinculado al botón Historial de visitas | 2.1 No ejecutar método invocador de ventana  |
-|  | 1.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
+| 2.1 botón Menú principal no funciona | 2.1.1 No ejecutar método invocador de ventana  |
+|  | 2.1.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
+| 2.2 botón Historial de visitas no funciona | 2.2.1 No ejecutar método invocador de ventana  |
+|  | 2.2.2 Enviar mensaje en pantalla "Ha ocurrido un error, inténtelo de nuevo"  |
