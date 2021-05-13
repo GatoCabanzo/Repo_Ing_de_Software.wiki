@@ -4,12 +4,12 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU06 | 
-| Descripción | Iniciar el temporizador que llevará el tiempo invertido en cada visita | 
-| Datos de entrada | Empezar visita, Diagnóstico final, Calificación, Terminar visita |
-| Datos de salida | Registro generado en tabla visitas |
+| Descripción | Iniciar el temporizador que llevará el tiempo invertido en cada visita. | 
+| Datos de entrada | Empezar visita, Diagnóstico final, Calificación, Terminar visita. |
+| Datos de salida | Registro generado en tabla visitas. |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ06 |
-| Precondiciones  | Debe oprimir el botón Iniciar visita que lo dirige a la ventana correspondiente al inicio de la visita. |
+| Precondiciones  | Debe oprimir el botón Iniciar visita, que lo dirige a la ventana correspondiente al inicio de la visita. |
 | Postcondiciones  | El programa debe almacenar la información registrada en los campos de la ventana, generar la persistencia en la tabla visitas, y posterior a esto los campos deben quedar vacíos. |
 | Mockup  | Se llega oprimiendo el botón de Iniciar visita  ![Untitled Diagram (17) (1)](https://user-images.githubusercontent.com/69229242/118083422-81d1d700-b384-11eb-9baa-9ab0d90f2171.png) |
 
