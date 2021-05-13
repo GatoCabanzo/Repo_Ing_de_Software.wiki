@@ -39,8 +39,10 @@
 | 4. La fecha ingresada es anterior o actual al día | 4.1 No almacenar información  | 
 |  | 4.2 Enviar mensaje en pantalla "ingresar fechas posteriores al día actual"  | 
 |  | 4.3 Devolver a pantalla de Crear visita con los campos restablecidos (vacíos)  | 
+| 4.1 Campo fecha contiene caracteres erróneos (letras) | 4.1.1 Enviar mensaje en pantalla "Dato fecha ingresado de manera incorrecta" | 
 | 5. Hora ingresada no esta disponible | 5.1 No almacenar información | 
 |  | 5.1 Enviar mensaje en pantalla "El técnico ya tiene visita programada en el horario seleccionado" | 
 |  | 5.2 Devolver a pantalla de Crear visita con los campos restablecidos (vacíos)  |
+| 5.1 Campo hora contiene caracteres erróneos (letras) | 4.1.1 Enviar mensaje en pantalla "Dato hora ingresado de manera incorrecta" | 
 | 6. La tabla seleccionada para almacenar los datos no existe | 6.1 Enviar mensaje en pantalla "No es posible almacenar la información" | 
 | 7. La tabla no muestra información | 7.1 Enviar mensaje en pantalla "No es posible acceder a la información de la tabla, intente de nuevo mas tarde" | 
