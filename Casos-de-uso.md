@@ -9,4 +9,4 @@
 | [CU05](CU05-Eliminar-registro-de-una-visita-agendada)  | Eliminar registro de una visita agendada | Suprimir la información almacenada en tabla, correspondiente a la visita seleccionada de acuerdo al id registrado en la ventana. | Alta |
 | [CU06](CU06-Iniciar-la-visita-y-contabilizar-tiempo)  | Iniciar la visita y contabilizar tiempo | Iniciar el temporizador que llevará el tiempo invertido en cada visita. | Alta |
 | [CU07](CU07-Mostrar-Historial-de-visitas-por-técnico)  | Mostrar Historial de visitas por técnico  | Mostrar la historial de visitas realizadas por técnico, a través de una tabla presentada en la ventana del programa. | Media | 
-| [CU08](CU08-Ver-historial-de-visitas)  | CU disponible | CU disponible. | - | 
+| [CU08](CU08-Disponible)  | CU disponible | CU disponible. | - | 
