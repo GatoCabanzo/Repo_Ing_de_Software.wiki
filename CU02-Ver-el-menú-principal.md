@@ -4,14 +4,14 @@
 | ------------- | ------------- |
 | Autor  | Alejandro Cabanzo -  21/04/2021 |
 | Código | CU02 | 
-| Descripción | Mostrar la ventana que contiene las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas | 
+| Descripción | Mostrar la ventana que contiene las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas. | 
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor  | Usuario  |
 | Requerimiento base  | RQ02 |
-| Precondiciones  | Debe oprimir el botón menú principal, que lo dirige a la ventana de las opciones establecidas para el agendamiento de visitas |
-| Postcondiciones  | El programa debe continuar a la ventana de la opción que escoja el usuario, entre las cuales debe estar, crear nueva visita, modificar visita, cancelar visita, e iniciar visita |
-| Mockup  | Se llega haciendo click en el botón Asignar visita.  ![Untitled Diagram (13)](https://user-images.githubusercontent.com/69229242/118075848-82fc0780-b376-11eb-843a-e558e9805768.png) |
+| Precondiciones  | Debe oprimir el botón Menú principal, que lo dirige a la ventana de las opciones establecidas para el agendamiento de visitas. |
+| Postcondiciones  | El programa debe continuar a la ventana de la opción que escoja el usuario, entre las cuales debe elegir: Crear nueva visita, Modificar visita, Cancelar visita, e Iniciar visita. |
+| Mockup  | Se llega haciendo click en el botón Menú principal.  ![Untitled Diagram (13)](https://user-images.githubusercontent.com/69229242/118075848-82fc0780-b376-11eb-843a-e558e9805768.png) |
 
 
 ### Flujo
