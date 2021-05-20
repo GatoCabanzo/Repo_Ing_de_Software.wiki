@@ -2,10 +2,10 @@
 
 | Código | Nombre corto | Descripción | Prioridad | Observaciones |
 | ------------- | ------------- | ------ | ------- | ------- |
-| [CU01](CU01-Iniciar-aplicación)  | Iniciar Aplicación  | Iniciar el programa, Mostrar la ventana principal de acceso a la aplicación. | Alta | ------- |
-| [CU02](CU02-Mostrar-el-menú-principal)  | Ver el menú principal  | Mostrar la ventana que contiene las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas. | Alta | ------- |
-| [CU03](CU03-Almacenar-nueva-visita)  | Almacenar nueva visita | Almacenar la información que contiene la programación de la visita técnica generada, la fecha de la visita creada debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | Alta | En desarrollo |
+| [CU01](CU01-Iniciar-aplicación)  | Iniciar Aplicación  | Iniciar el programa, Mostrar la ventana principal de acceso a la aplicación. | Alta | Completado |
+| [CU02](CU02-Mostrar-el-menú-principal)  | Ver el menú principal  | Mostrar la ventana que contiene las cuatro opciones principales para crear, modificar, cancelar e iniciar las visitas. | Media | Completado |
+| [CU03](CU03-Almacenar-nueva-visita)  | Almacenar nueva visita | Almacenar la información que contiene la programación de la visita técnica generada, la fecha de la visita creada debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | Alta | Completado |
 | [CU04](CU04-Almacenar-información-modificada-de-la-visita)  | Almacenar información modificada de la visita | Almacenar la nueva información registrada para una visita programada anteriormente, la nueva fecha para la visita debe ser posterior a hoy y la hora de la visita debe estar disponible en la tabla donde persiste la información. | Alta |------- |
-| [CU05](CU05-Eliminar-registro-de-una-visita-agendada)  | Eliminar registro de una visita agendada | Suprimir la información almacenada en tabla, correspondiente a la visita seleccionada de acuerdo al id registrado en la ventana. | Alta |------- |
+| [CU05](CU05-Eliminar-registro-de-una-visita-agendada)  | Eliminar registro de una visita agendada | Suprimir la información almacenada en tabla, correspondiente a la visita seleccionada de acuerdo al id registrado en la ventana. | Alta | En desarrollo |
 | [CU06](CU06-Iniciar-la-visita-y-contabilizar-tiempo)  | Iniciar la visita y contabilizar tiempo | Iniciar el temporizador que llevará el tiempo invertido en cada visita. | Alta |------- |
 | [CU07](CU07-Mostrar-Historial-de-visitas-por-técnico)  | Mostrar Historial de visitas por técnico  | Mostrar la historial de visitas realizadas por técnico, a través de una tabla presentada en la ventana del programa. | Media | ------- |
