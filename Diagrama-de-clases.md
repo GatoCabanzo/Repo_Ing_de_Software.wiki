@@ -1,3 +1,3 @@
 ### Diagrama de clases
 
-![Clase UML](https://user-images.githubusercontent.com/69229242/118933089-67f93c80-b90e-11eb-8a10-0f78dd56ae5e.png)
+![Clase UML (1)](https://user-images.githubusercontent.com/69229242/118934606-25386400-b910-11eb-8301-636516f6263b.png)
